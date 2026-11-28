@@ -16,7 +16,7 @@ I deployed an isolated lab, connected Windows and Linux endpoints to a Wazuh SIE
 
 Tools: VirtualBox, Docker, Wazuh, Sysmon, Nmap, PowerShell, Windows Event Logs.
 
-Network diagram: [`docs/network-diagram.png`](docs/network-diagram.png)
+Network diagram: [network-diagram.png](network-diagram.png)
 
 ## What I did
 
