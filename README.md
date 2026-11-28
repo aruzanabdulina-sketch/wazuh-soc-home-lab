@@ -40,7 +40,6 @@ Network diagram: [network-diagram.png](network-diagram.png)
 | System Network Configuration Discovery | T1016 | `ipconfig` |
 | System Information Discovery | T1082 | system info commands |
 
-Full table: [`docs/mitre-attack-mapping.md`](docs/mitre-attack-mapping.md)
 
 ## Key findings
 
