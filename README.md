@@ -64,12 +64,10 @@ Full table: [`docs/mitre-attack-mapping.md`](docs/mitre-attack-mapping.md)
 └── docs/                 Network diagram, MITRE ATT&CK mapping
 ```
 
-## Next steps
+## Limitations
 
-- Add network-level detection with Suricata or Zeek
-- Continue with threat hunting
-- Tune rules to reduce false positives
-
+- Host-based agents did not detect Nmap scans; network-level detection (Suricata or Zeek) would be needed to cover this gap.
+- The lab is small (3 hosts), so the rules were not tested under realistic log volume.
 ## About me
 
 Aruzhan Abdulina, cybersecurity student at Astana IT University (graduating 2027), looking for a SOC analyst internship or junior position in Astana.
