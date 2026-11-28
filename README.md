@@ -50,9 +50,9 @@ Full table: [`docs/mitre-attack-mapping.md`](docs/mitre-attack-mapping.md)
 
 ## Screenshots
 
-![Wazuh dashboard](screenshots/01-wazuh-dashboard.png)
-![RDP brute-force alert](screenshots/02-rdp-bruteforce-alert.png)
-![FIM alert](screenshots/03-fim-alert.png)
+![Wazuh dashboard](01-wazuh-dashboard.png)
+![RDP brute-force alert](02-rdp-bruteforce-alert.png)
+![FIM alert](03-fim-alert.png)
 
 ## Repository structure
 
